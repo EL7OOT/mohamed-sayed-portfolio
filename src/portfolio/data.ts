@@ -93,7 +93,7 @@ export const PROFILE = {
   location: "Assiut, Egypt",
   intro:
     "I build web and mobile applications — interactive frontends with React and TypeScript, dependable backends with Laravel, Node.js and NestJS, and mobile experiences with Flutter.",
-  email: "hosamabdo306@gmail.com",
+  email: "mohameddsayedd2003@gmail.com",
   github: "https://github.com/EL7OOT",
   linkedin: "https://www.linkedin.com/in/mohamed-sowaify/",
   whatsapp: {
