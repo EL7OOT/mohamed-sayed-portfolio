@@ -83,7 +83,7 @@ export const DESTINATIONS: Destination[] = [
 ];
 
 export const CV_DOWNLOAD = {
-  url: cvAsset.url,
+  url: "/source-assets/Mohamed_Sayed_CV_Updated_Original_Design.pdf",
   filename: "Mohamed_Sayed_CV_Updated_Original_Design.pdf",
 };
 
